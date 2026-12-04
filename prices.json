@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-03T06:09:12+08:00",
+  "updatedAt": "2026-12-04T21:35:05+08:00",
   "timezone": "Asia/Taipei",
   "symbols": {
     "0056": {
-      "price": 48.02,
+      "price": 48.22,
       "name": "元大高股息",
       "source": "TWSE MIS",
-      "tradeTime": "20261202 13:30:00"
+      "tradeTime": "20261204 13:30:00"
     },
     "00878": {
-      "price": 29.54,
+      "price": 29.26,
       "name": "國泰永續高股息",
       "source": "TWSE MIS",
-      "tradeTime": "20261202 13:30:00"
+      "tradeTime": "20261204 13:30:00"
     },
     "00919": {
-      "price": 28.63,
+      "price": 28.05,
       "name": "群益台灣精選高息",
       "source": "TWSE MIS",
-      "tradeTime": "20261202 13:30:00"
+      "tradeTime": "20261204 13:30:00"
     }
   }
 }
