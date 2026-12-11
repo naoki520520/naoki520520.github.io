@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:37:28+08:00",
+  "updatedAt": "2026-12-11T08:26:36+08:00",
   "timezone": "Asia/Taipei",
   "symbols": {
     "0056": {
@@ -36,8 +36,15 @@
     },
     "00878": {
       "name": "國泰永續高股息",
-      "currentDividend": 1.01,
+      "currentDividend": 1.25,
       "history": [
+        {
+          "q": "26Q4",
+          "v": 1.25,
+          "exDate": "2026-11-17",
+          "payDate": "2026-12-11",
+          "source": "Cathay official API"
+        },
         {
           "q": "26Q3",
           "v": 1.01,
@@ -57,13 +64,6 @@
           "v": 0.42,
           "exDate": "2026-02-26",
           "payDate": "2026-03-23",
-          "source": "Cathay official API"
-        },
-        {
-          "q": "25Q4",
-          "v": 0.4,
-          "exDate": "2025-11-18",
-          "payDate": "2025-12-12",
           "source": "Cathay official API"
         }
       ],
