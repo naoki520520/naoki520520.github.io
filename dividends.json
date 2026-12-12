@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:26:36+08:00",
+  "updatedAt": "2026-12-12T08:40:26+08:00",
   "timezone": "Asia/Taipei",
   "symbols": {
     "0056": {
@@ -67,7 +67,7 @@
           "source": "Cathay official API"
         }
       ],
-      "source": "Cathay official API",
+      "source": "fallback old dividends.json after official fetch failed: HTTPError",
       "policy": "latest four paid records by payDate"
     },
     "00919": {
